@@ -1,0 +1,11 @@
+webServer/node_modules/
+
+config/
+
+node_modules/
+
+.vscode/
+
+web/node_modules/
+
+web/build/
